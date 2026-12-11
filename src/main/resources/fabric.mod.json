@@ -1,0 +1,22 @@
+{
+	"schemaVersion": 1,
+	"id": "bloom",
+	"version": "${version}",
+	"name": "Bloom",
+	"description": "LCMAC, RCMAC, LeapOrder, icantee, AutoTerms, Party Return, Conjuring, Melon ESP, DeathTick, Lever Sound, chat filters, Night Owl menu, Non-Star Mob Hider and zpew (by hawkzlol) in one client mod.",
+	"authors": ["soshimee", "Fysiikka", "Claude", "hawkzlol (zpew)"],
+	"license": "All-Rights-Reserved",
+	"environment": "client",
+	"entrypoints": {
+		"client": ["dev.bloom.BloomClient", "com.hawkslol.zpbw.ZpbwClient"]
+	},
+	"mixins": ["bloom.mixins.json", "zpbw.mixins.json"],
+	"provides": ["zpbw"],
+	"depends": {
+		"fabricloader": ">=0.19.5",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*",
+		"fabric-language-kotlin": ">=1.13.13+kotlin.2.4.10"
+	}
+}

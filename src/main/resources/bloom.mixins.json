@@ -1,0 +1,23 @@
+{
+	"required": true,
+	"package": "dev.bloom.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"ClientCommonPacketListenerImplMixin",
+		"ClientPacketListenerMixin",
+		"MinecraftInvoker",
+		"LeverSoundMinecraftMixin",
+		"MouseHandlerMixin",
+		"NonStarEntityRenderDispatcherMixin",
+		"autoterms.MixinAbstractContainerScreen",
+		"autoterms.MixinConnection",
+		"autoterms.MixinGui",
+		"autoterms.MixinHud",
+		"autoterms.MixinKeyboardInput",
+		"autoterms.MixinMinecraft",
+		"autoterms.MixinMouseHandler"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

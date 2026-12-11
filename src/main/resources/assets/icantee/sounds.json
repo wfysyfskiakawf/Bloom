@@ -1,0 +1,42 @@
+{
+  "alert1": {
+    "sounds": [
+      {
+        "name": "icantee:alert1",
+        "stream": false
+      }
+    ]
+  },
+  "alert2": {
+    "sounds": [
+      {
+        "name": "icantee:alert2",
+        "stream": false
+      }
+    ]
+  },
+  "alert3": {
+    "sounds": [
+      {
+        "name": "icantee:alert3",
+        "stream": false
+      }
+    ]
+  },
+  "alert4": {
+    "sounds": [
+      {
+        "name": "icantee:alert4",
+        "stream": false
+      }
+    ]
+  },
+  "trumpet": {
+    "sounds": [
+      {
+        "name": "icantee:trumpet",
+        "stream": false
+      }
+    ]
+  }
+}

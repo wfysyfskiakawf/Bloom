@@ -1,0 +1,13 @@
+Bloom combines ported/re-implemented logic from:
+ - lcmac (ChatTriggers module) by soshimee
+ - Party Return 1.1.0 by Fysiikka - MIT License
+ - Conjujunonring 1.1.3 - CC0-1.0
+ - icantee (EE2/EE3/AT 1/AT 3 alerts, leap highlight modelled on Engineer Client's Recore) - merged into this mod
+ - AutoTerms (terminal solver, Burst/Normal cadence, No-gui) - written by Claude; package dev.bloom.autoterms
+ - Night Owl menu (clean title screen) - merged in as dev.bloom.nightowl, switch in the GUI (Visual)
+ - Non-Star Mob Hider - merged in as dev.bloom.nonstar, switch in the GUI (Dungeons)
+ - Menu look modelled on the Vigilance settings window that Bloom used (look only, no Vigilance or Bloom code)
+ - zpew = Zero Ping Blinkwarp (zpbw) by hawkzlol - https://github.com/hawkzlol/zpbw - MIT License.
+   Included unmodified (packages com.hawkslol.zpbw.*, 26.3 sources, zpbw.mixins.json, its assets).
+   Shoutout to hawkzlol for creating it. Its licence text is in META-INF/licenses/LICENSE-zpbw-hawkzlol.
+   Because the mod id "zpbw" is provided by this mod, do not install the standalone zpbw jar next to it.

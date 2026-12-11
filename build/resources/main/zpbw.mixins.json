@@ -1,0 +1,35 @@
+{
+  "required": true,
+  "package": "com.hawkslol.zpbw.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "ZpbwTabOverlayAccessor",
+    "ZpbwEtherwarpSoundMixin",
+    "ZpbwLandingCameraMixin",
+    "ZpbwOverlayPriorityMixin",
+    "ZpbwInputDispatchMixin",
+    "ZpbwConnectionMixin",
+    "ZpbwTeleportMixin",
+    "ZpbwRotationMixin",
+    "ZpbwUseMixin",
+    "ZpbwPlayerAccessor",
+    "ZpbwSourceTickMixin",
+    "ZpbwGameModeAccessor",
+    "ZpbwPhysicsMixin",
+    "ZpbwMinecraftAccessor",
+    "ZpbwEntityClickMixin",
+    "ZpbwSneakMixin",
+    "ZpbwSneakBindingTraceMixin",
+    "ZpbwSneakSampleMixin",
+    "ZpbwInputAccessor",
+    "ZpbwLatchedInputMixin",
+    "ZpbwLatchedClickMixin",
+    "ZpbwLatchedGameModeMixin",
+    "ZpbwHotbarDropMixin",
+    "ZpbwRecoveryMotionMixin",
+    "ZpbwAuthoritativeMotionMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
